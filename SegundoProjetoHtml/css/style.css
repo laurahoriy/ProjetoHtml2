@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(254, 142, 250);
+}
+.nome{
+    color: #550475;
+    background-color: #e53bac;
+    padding-left: 10cm;
+    font: 1cm sans-serif;
+}
+.nome2{
+    color: #550475;
+    font: 1cm sans-serif;
+}
+.nome3{
+    color: #550475;
+}
+.nome4{
+    color: #550475;
+    font: 1cm sans-serif;
+}
+.nome5{
+    color: #550475;
+}
+
+
